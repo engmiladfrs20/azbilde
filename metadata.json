@@ -1,0 +1,6 @@
+{
+  "name": "مستندساز چونساخت تاسیسات (As-Built MEP)",
+  "description": "سیستم ثبت مستندات تصویری چونساخت تاسیسات ساختمان روی نقشه‌های PDF و تصویر با کدگذاری خودکار، واترمارک، آرشیو آفلاین IndexedDB، پشتیبان‌گیری ZIP و چاپ گزارش مهندسی.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
